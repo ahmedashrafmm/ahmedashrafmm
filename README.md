@@ -12,6 +12,7 @@ from speech recognition and medical imaging to federated learning and parallel c
 | Project | What it does | Stack |
 |---|---|---|
 | [**FedKG-Maint**](https://github.com/ahmedashrafmm/FedKG-Maint) | Privacy-preserving predictive maintenance: federated learning + differential privacy, a maintenance knowledge graph and LLM explanations | PyTorch · scikit-learn · NetworkX |
+| [**EJUST Timetable Scheduler**](https://github.com/ahmedashrafmm/ejust-timetable-scheduler) · [live](https://ahmedashrafmm.github.io/ejust-timetable-scheduler/) | Builds clash-free university timetables (346 weekly sessions, solved to optimal) and publishes views for every section, professor, TA and room | OR-Tools CP-SAT · GitHub Actions · Pages |
 | [**Kitchen Appliance RAG Assistant**](https://github.com/ahmedashrafmm/ITI-Project-Kitchen-appliance-rag-assistant) | Upload a photo, YOLOv8 detects the appliance, and a local LLM answers from the right manual with citations | RAG · ChromaDB · Ollama · YOLOv8 |
 | [**Arabic Speech Analysis System**](https://github.com/ahmedashrafmm/Speech-to-text-Project) | Arabic ASR with Whisper (WER/CER evaluated), voice emotion detection and keyword spotting in a Gradio app | Whisper · Librosa · Gradio |
 | [**Hybrid Parallel GA for TSP**](https://github.com/ahmedashrafmm/Parallel-Genetic-Algorithm) | Island-model genetic algorithm for the Travelling Salesman Problem, parallelised with MPI + OpenMP | C++ · MPI · OpenMP |
@@ -37,7 +38,7 @@ from speech recognition and medical imaging to federated learning and parallel c
 
 **Data & vision:** Pandas · NumPy · Matplotlib · OpenCV · Librosa
 
-**Other:** MPI · OpenMP · ASP.NET Core · Gradio · Jupyter · Git
+**Other:** OR-Tools (CP-SAT) · MPI · OpenMP · ASP.NET Core · Gradio · Jupyter · Git
 
 ---
 
